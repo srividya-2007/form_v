@@ -1,0 +1,124 @@
+/* =====================
+   Page Layout
+===================== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* =====================
+   Card Styles
+===================== */
+.card {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  width: 400px;
+  max-width: 95%;
+}
+
+.card h2 {
+  margin: 0 0 20px;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* =====================
+   Form Group
+===================== */
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* =====================
+   Input Styles
+===================== */
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus effect */
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 3px rgba(0,123,255,0.5);
+}
+
+/* Error state (when aria-invalid=true) */
+input[aria-invalid="true"] {
+  border-color: red;
+  background: #fff6f6;
+}
+
+/* =====================
+   Error Message
+===================== */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* =====================
+   Submit Button
+===================== */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Disabled button */
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* =====================
+   Info Text
+===================== */
+.tip {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.tip code {
+  background: #f1f1f1;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
